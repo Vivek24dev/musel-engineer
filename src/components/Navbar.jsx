@@ -23,7 +23,7 @@ export default function Navbar({ onBookTrial }) {
           </div>
           <div>
             <span className="block font-display text-xl font-extrabold uppercase tracking-wider text-white leading-none">
-              Muscle Engineer
+              Muscle Engineer Gym
             </span>
             <span className="block text-[11px] font-medium uppercase tracking-[0.2em] text-zinc-400">
               Shivamogga

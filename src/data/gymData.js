@@ -1,6 +1,6 @@
 export const GYM_INFO = {
-  name: 'Muscle Engineer Gym',
-  fullName: 'Gym Shivamogga - Muscle Engineer Gym',
+  name: 'Muscle Engineer Gym Shivamogga',
+  fullName: 'Muscle Engineer Gym Shivamogga',
   city: 'Shivamogga',
   neighborhood: 'Vinoba Nagara',
   phoneDisplay: '+91 80506 95898',
